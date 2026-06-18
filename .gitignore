@@ -1,0 +1,9 @@
+output/
+data/train/
+data/test/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.claude/
+*.docx
